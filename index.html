@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Sahtout – Cybersécurité, SOC Analyst et gouvernance des risques</title>
+<meta name="description" content="Portfolio d'Ahmed Sahtout, ingénieur cybersécurité et SOC Analyst en alternance (Mastère CESI). Globe de menaces, déroulé d'un incident, compétences, projets. Disponible à partir d'octobre 2027 (CDI ou V.I.E).">
+<meta name="author" content="Ahmed Sahtout">
+<meta name="theme-color" content="#04070d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ahmed Sahtout – Cybersécurité et SOC Analyst">
+<meta property="og:description" content="Détection, réponse à incident, audits et gouvernance des risques. Disponible à partir d'octobre 2027 (CDI ou V.I.E).">
+<meta property="og:image" content="assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  (function () {
+    var l = null;
+    try { l = localStorage.getItem("lang"); } catch (e) {}
+    if (!l) l = (navigator.language || "fr").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+    document.documentElement.setAttribute("lang", l);
+  })();
+</script>
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ahmed Sahtout",
+  "jobTitle": "Ingénieur cybersécurité, SOC Analyst",
+  "worksFor": { "@type": "Organization", "name": "Groupe IRCEM" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "CESI" },
+    { "@type": "CollegeOrUniversity", "name": "Junia" }
+  ],
+  "knowsAbout": ["Cybersécurité", "SOC", "Réponse à incident", "ISO 27001", "RGPD", "MITRE ATT&CK", "Proxmox", "Active Directory"],
+  "sameAs": ["https://www.linkedin.com/in/ahmed-s59"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+
+<header class="bar" id="bar">
+  <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>Ahmed Sahtout</a>
+  <nav class="nav" aria-label="Navigation">
+    <a href="#incident" data-i18n="nav_incident">Incident</a>
+    <a href="#parcours" data-i18n="nav_path">Parcours</a>
+    <a href="#competences" data-i18n="nav_skills">Compétences</a>
+    <a href="#projets" data-i18n="nav_projects">Projets</a>
+    <a href="#certifications" data-i18n="nav_certs">Certifications</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <div class="seg" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" lang="fr" aria-pressed="true">FR</button>
+    <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-label="Présentation">
+    <div class="wrap">
+      <div>
+        <p class="pill"><i aria-hidden="true"></i><span data-i18n="avail_short">Disponible à partir d'octobre 2027</span></p>
+        <h1>
+          <span class="line" style="--i:0"><span data-i18n="hero_l1">Je traite les alertes,</span></span>
+          <span class="line" style="--i:1"><span data-i18n="hero_l2">je cadre les risques,</span></span>
+          <span class="line" style="--i:2"><span data-i18n="hero_l3">je documente tout.</span></span>
+        </h1>
+        <p class="role" data-i18n="role">Ingénieur cybersécurité, SOC Analyst</p>
+        <p class="lead" data-i18n="hero_lead"></p>
+        <div class="cta">
+          <a class="btn" href="#incident" data-i18n="cta_incident">Voir un incident de bout en bout</a>
+          <a class="btn ghost" href="cv/CV_Ahmed_SAHTOUT_FR.pdf" data-i18n="cta_cv" download>Télécharger mon CV</a>
+        </div>
+        <p class="facts" data-i18n="facts"></p>
+      </div>
+      <div class="globe-wrap">
+        <canvas class="globe" id="globe" role="img" data-i18n-label="globe_label" aria-label="Globe 3D animé"></canvas>
+        <p class="legend" id="legend"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="incident" aria-labelledby="h-incident">
+    <div class="wrap">
+      <div class="pipe-top">
+        <div>
+          <h2 id="h-incident" data-i18n="pipe_h">Du signal au rapport</h2>
+          <p class="sub" data-i18n="pipe_sub"></p>
+        </div>
+        <button type="button" class="toggle" id="auto" aria-pressed="true"></button>
+      </div>
+      <div class="pipe" id="pipe" role="group" data-i18n-label="pipe_label" aria-label="Étapes"></div>
+      <div class="pipe-body">
+        <div class="stage-card" id="stage-card" aria-live="polite"></div>
+        <div class="console">
+          <div class="console-head"><span data-i18n="console">Journal d'événements fictif</span><span id="console-stage"></span></div>
+          <div class="log" id="log" role="log" aria-live="off"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="parcours" aria-labelledby="h-path">
+    <div class="wrap">
+      <h2 id="h-path" data-i18n="path_h">Parcours</h2>
+      <p class="sub" data-i18n="path_sub"></p>
+      <h3 class="group-title" data-i18n="exp_h">Expérience</h3>
+      <ol class="timeline" id="exp"></ol>
+      <h3 class="group-title" data-i18n="edu_h">Formation</h3>
+      <ol class="timeline" id="edu"></ol>
+    </div>
+  </section>
+
+  <section class="block" id="competences" aria-labelledby="h-skills">
+    <div class="wrap">
+      <h2 id="h-skills" data-i18n="skills_h">Compétences</h2>
+      <p class="sub" data-i18n="skills_sub"></p>
+      <div class="graph-wrap"><svg class="graph" id="graph" viewBox="-40 -30 1080 640" role="group" data-i18n-label="graph_label" aria-label="Graphe des compétences"></svg></div>
+      <div class="skill-list" id="skill-list"></div>
+      <div class="skill-panel idle" id="skill-panel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="block" id="projets" aria-labelledby="h-projects">
+    <div class="wrap">
+      <h2 id="h-projects" data-i18n="projects_h">Projets</h2>
+      <p class="sub" data-i18n="projects_sub"></p>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="block" id="certifications" aria-labelledby="h-certs">
+    <div class="wrap">
+      <h2 id="h-certs" data-i18n="certs_h">Certifications</h2>
+      <ul class="certs" id="certs"></ul>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact" aria-labelledby="h-contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <h2 id="h-contact" data-i18n="contact_h">Échangeons</h2>
+        <p class="sub" data-i18n="contact_lead"></p>
+        <div class="contact-actions">
+          <button type="button" class="btn" id="copy-mail" data-i18n="copy_mail">Copier l'adresse e-mail</button>
+          <a class="btn ghost" href="#" id="mailto" data-i18n="write">Écrire un e-mail</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/ahmed-s59" rel="noopener" target="_blank">LinkedIn</a>
+          <a class="btn ghost" href="cv/CV_Ahmed_SAHTOUT_FR.pdf" data-i18n="cv_fr" download>CV (FR)</a>
+          <a class="btn ghost" href="cv/CV_Ahmed_SAHTOUT_EN.pdf" data-i18n="cv_en" download>CV (EN)</a>
+        </div>
+        <p class="mail-line" id="mail-line" role="status"></p>
+      </div>
+      <p class="foot" data-i18n="footer"></p>
+    </div>
+  </section>
+</main>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-in" id="dlg-in"></div>
+</dialog>
+
+<noscript>
+  <p style="padding:24px;max-width:60ch;margin:0 auto">Ce portfolio utilise JavaScript pour son contenu interactif. Mon CV est disponible ici : <a href="cv/CV_Ahmed_SAHTOUT_FR.pdf">CV en français</a> · <a href="cv/CV_Ahmed_SAHTOUT_EN.pdf">CV in English</a>.</p>
+</noscript>
+
+<script src="assets/land.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
