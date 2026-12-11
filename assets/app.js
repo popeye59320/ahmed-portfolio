@@ -10,15 +10,15 @@
     fr: {
       skip: "Aller au contenu",
       nav_incident: "Incident", nav_path: "Parcours", nav_skills: "Compétences", nav_projects: "Projets", nav_certs: "Certifications", nav_contact: "Contact",
-      avail_short: "Disponible à partir d'octobre 2027",
-      hero_l1: "Je traite les alertes,", hero_l2: "je cadre les risques,", hero_l3: "je documente tout.",
-      role: "Ingénieur cybersécurité, SOC Analyst",
-      hero_lead: "En alternance chez Groupe IRCEM, en dernière année de Mastère au CESI. J'analyse les alertes, je conduis les audits internes et je rédige ce qui en découle : rapports, procédures, plans d'action.",
+      avail_short: "Alternance cybersécurité et réseaux dès janvier 2027",
+      hero_l1: "Je sécurise les réseaux,", hero_l2: "je surveille les alertes,", hero_l3: "je documente tout.",
+      role: "Alternant cybersécurité et réseaux",
+      hero_lead: "Alternant en cybersécurité chez Groupe IRCEM depuis septembre 2024, en Mastère Infrastructures et Cybersécurité au CESI. Je travaille sur Active Directory, les pare-feu, les accès (MFA, moindre privilège) et la supervision des alertes, et je documente chaque procédure pour qu'elle serve à l'équipe.",
       cta_incident: "Voir un incident de bout en bout", cta_cv: "Télécharger mon CV",
-      facts: "Certifié Stormshield CSNA et Fortinet NSE 1, 2 et 3. Je cherche un CDI ou un V.I.E au Luxembourg, en Suisse ou en Belgique, et je reste joignable dès maintenant.",
-      globe_label: "Globe 3D animé : attaques fictives interceptées vers le Luxembourg. Faites glisser pour le faire tourner.",
+      facts: "Certifié Stormshield CSNA et Fortinet NSE 1, 2 et 3. Je cherche une alternance en cybersécurité, réseaux et gestion du parc à partir de janvier 2027, dans la métropole lilloise, avec présence sur site.",
+      globe_label: "Globe 3D animé : attaques fictives interceptées vers Lille. Faites glisser pour le faire tourner.",
       legend: function () { return '<b class="a">Arc ambre</b> : attaque simulée. <b class="c">Anneau cyan</b> : interception. Trafic fictif, globe orientable à la souris.'; },
-      hub: "Luxembourg",
+      hub: "Lille",
       pipe_h: "Du signal au rapport",
       pipe_sub: "Les six étapes de mes playbooks de réponse à incident. Cliquez sur une étape ou laissez défiler.",
       pipe_label: "Étapes d'un incident",
@@ -36,25 +36,25 @@
       see_detail: "Voir le détail", close: "Fermer", skills_label: "Compétences",
       certs_h: "Certifications",
       contact_h: "Échangeons",
-      contact_lead: "Je cherche un CDI ou un V.I.E à partir d'octobre 2027, au Luxembourg, en Suisse ou en Belgique. Je reste joignable d'ici là : un message suffit, je réponds vite.",
+      contact_lead: "Je cherche une alternance en cybersécurité et réseaux à partir de janvier 2027, dans la métropole lilloise. Un message suffit, je réponds vite. Mon CV est en téléchargement ci-dessous.",
       copy_mail: "Copier l'adresse e-mail", write: "Écrire un e-mail", copied: "Adresse copiée : ",
       cv_fr: "CV (FR)", cv_en: "CV (EN)",
       footer: "Page statique : pas de cookies, pas de traceurs, polices hébergées avec le site. Données du globe et journal d'événements fictifs. Mise à jour en décembre 2026.",
-      title: "Ahmed Sahtout – Cybersécurité, SOC Analyst et gouvernance des risques",
-      desc: "Portfolio d'Ahmed Sahtout, ingénieur cybersécurité et SOC Analyst en alternance (Mastère CESI). Globe de menaces, déroulé d'un incident, compétences, projets. Disponible à partir d'octobre 2027 (CDI ou V.I.E)."
+      title: "Ahmed Sahtout – Alternance cybersécurité et réseaux, janvier 2027",
+      desc: "Portfolio d'Ahmed Sahtout, alternant en cybersécurité (Mastère CESI, Groupe IRCEM). Réseaux, Active Directory, pare-feu, documentation, projets et home lab. Recherche une alternance à partir de janvier 2027, métropole lilloise."
     },
     en: {
       skip: "Skip to content",
       nav_incident: "Incident", nav_path: "Experience", nav_skills: "Skills", nav_projects: "Projects", nav_certs: "Certifications", nav_contact: "Contact",
-      avail_short: "Available from October 2027",
-      hero_l1: "I triage alerts,", hero_l2: "I frame risks,", hero_l3: "I document everything.",
-      role: "Cybersecurity engineer, SOC Analyst",
-      hero_lead: "On a work-study contract at Groupe IRCEM, in the final year of a Master's at CESI. I analyze alerts, run internal audits and write what follows: reports, procedures, action plans.",
+      avail_short: "Work-study in cybersecurity and networks from January 2027",
+      hero_l1: "I secure networks,", hero_l2: "I monitor alerts,", hero_l3: "I document everything.",
+      role: "Cybersecurity and network work-study student",
+      hero_lead: "Work-study cybersecurity role at Groupe IRCEM since September 2024, alongside a Master's in Infrastructure and Cybersecurity at CESI. I work on Active Directory, firewalls, access control (MFA, least privilege) and alert monitoring, and I document every procedure so the team can reuse it.",
       cta_incident: "Follow an incident end to end", cta_cv: "Download my resume",
-      facts: "Stormshield CSNA and Fortinet NSE 1, 2 and 3 certified. I am looking for a CDI or V.I.E in Luxembourg, Switzerland or Belgium, and I am reachable now.",
-      globe_label: "Animated 3D globe: fictional attacks intercepted towards Luxembourg. Drag to rotate it.",
+      facts: "Stormshield CSNA and Fortinet NSE 1, 2 and 3 certified. I am looking for a work-study position in cybersecurity, networks and device management from January 2027, in the Lille area, on site.",
+      globe_label: "Animated 3D globe: fictional attacks intercepted towards Lille. Drag to rotate it.",
       legend: function () { return '<b class="a">Amber arc</b>: simulated attack. <b class="c">Cyan ring</b>: interception. Fictional traffic, drag the globe to rotate it.'; },
-      hub: "Luxembourg",
+      hub: "Lille",
       pipe_h: "From signal to report",
       pipe_sub: "The six steps of my incident response playbooks. Click a step or let it run.",
       pipe_label: "Incident steps",
@@ -72,12 +72,12 @@
       see_detail: "See details", close: "Close", skills_label: "Skills",
       certs_h: "Certifications",
       contact_h: "Let's talk",
-      contact_lead: "I am looking for a CDI or a V.I.E from October 2027 in Luxembourg, Switzerland or Belgium. I remain reachable until then: a message is enough, and I reply quickly.",
+      contact_lead: "I am looking for a work-study position in cybersecurity and networks from January 2027, in the Lille area. A message is enough, and I reply quickly. My resume is available below.",
       copy_mail: "Copy email address", write: "Send an email", copied: "Address copied: ",
       cv_fr: "CV (FR)", cv_en: "Resume (EN)",
       footer: "Static page: no cookies, no trackers, fonts hosted with the site. Globe data and event log are fictional. Updated December 2026.",
-      title: "Ahmed Sahtout – Cybersecurity, SOC Analyst and risk governance",
-      desc: "Portfolio of Ahmed Sahtout, cybersecurity engineer and SOC Analyst on a work-study contract (CESI Master's). Threat globe, incident walkthrough, skills, projects. Available from October 2027 (CDI or V.I.E)."
+      title: "Ahmed Sahtout – Work-study in cybersecurity and networks, January 2027",
+      desc: "Portfolio of Ahmed Sahtout, cybersecurity work-study student (CESI Master's, Groupe IRCEM). Networks, Active Directory, firewalls, documentation, projects and home lab. Looking for a work-study position from January 2027, Lille area."
     }
   };
 
@@ -470,7 +470,7 @@
     $$("[data-i18n-label]").forEach(function (n) { n.setAttribute("aria-label", t[n.getAttribute("data-i18n-label")]); });
     $$("[data-lang]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === state.lang)); });
     $("#legend").innerHTML = t.legend();
-    $("#mailto").setAttribute("href", "mailto:" + EMAIL);
+    $("#mailto").setAttribute("href", "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Alternance Cyber - Ahmed SAHTOUT"));
   }
   function setLang(l) { state.lang = l; store.set("lang", l); applyStatic(); renderAll(); }
 
@@ -478,7 +478,7 @@
 
   var Globe = (function () {
     var canvas = $("#globe"), ctx = canvas.getContext("2d");
-    var HUB = [49.6, 6.1];
+    var HUB = [50.63, 3.06];
     var land = (window.LAND_DATA || "").split(";").filter(Boolean).map(function (s) {
       var p = s.split(","); return ll2v(+p[0], +p[1]);
     });
@@ -629,7 +629,7 @@
       var dt = Math.min(0.05, (ts - (last || ts)) / 1000); last = ts;
       if (!dragging && ts > resumeAt) {
         var hv = rotate(hubV, rot);
-        var speed = hv[2] > 0.2 ? 0.05 : 0.3;                 // lent quand le Luxembourg est visible
+        var speed = hv[2] > 0.2 ? 0.05 : 0.3;                 // lent quand Lille est visible
         rot += speed * dt * spin;
       }
       if (ts > nextSpawn) { spawn(ts); nextSpawn = ts + 700 + Math.random() * 700; }
